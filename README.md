@@ -65,3 +65,11 @@ Install Docker:
 
     sudo apt install docker.io docker-compose-v2
     sudo usermod -a -G docker victor
+
+Fix permisions on mounted host drive:
+
+    cat /etc/wsl.conf
+    
+    [automount]
+    enabled=true
+    options=metadata,uid=1000,gid=1000,umask=022
